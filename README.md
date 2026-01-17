@@ -1,4 +1,7 @@
 ## Hi there 👋
+Advancing design theory & methods to support cross-boundary design work.
+
+I'm an assistant professor of Systems Engineering, Design and Management at Virginia Tech. My research advances design theory, methods, and AI tools to help people better design together across disciplinary, organizational, and cultural boundaries. Then my partners and I apply these to address complex societal challenges like access to clean water, energy, or healthcare.
 
 <!--
 **reybru/reybru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
